@@ -1,0 +1,99 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===============================
+# Virtual environments
+# ===============================
+venv/
+.venv/
+env/
+.env/
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+.spyproject/
+*.swp
+*.swo
+.project
+.classpath
+
+# ===============================
+# PyTorch / ML frameworks
+# ===============================
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+
+# ===============================
+# Project-specific model weights
+# ===============================
+pretrained_models/
+cache/
+
+# ===============================
+# Generated outputs
+# ===============================
+output/
+input/hairstyle/face/
+datasets/celeba_hq/
+datasets/ffhq/
+
+# ===============================
+# Evaluation / temp
+# ===============================
+Evaluation/TTUR-FID_tensorflow\ v1/d1/
+Evaluation/TTUR-FID_tensorflow\ v1/d2/
+Evaluation/TTUR-FID_tensorflow\ v1/FID_vs_Inception_Score/
+Evaluation/TTUR-FID_tensorflow\ v1/FIDvsINC/
+Evaluation/TTUR-FID_tensorflow\ v1/Results/
+Evaluation/TTUR-FID_tensorflow\ v1/Toy_Data_Example/
+Evaluation/TTUR-FID_tensorflow\ v1/BEGAN_FID_batched/data/
+Evaluation/TTUR-FID_tensorflow\ v1/BEGAN_FID_batched/logs/
+Evaluation/TTUR-FID_tensorflow\ v1/BEGAN_FID_batched/stats/
+Evaluation/TTUR-FID_tensorflow\ v1/DCGAN_FID_batched/logs/
+Evaluation/TTUR-FID_tensorflow\ v1/DCGAN_FID_batched/stats/
+Evaluation/TTUR-FID_tensorflow\ v1/WGAN_GP/data/
+Evaluation/TTUR-FID_tensorflow\ v1/WGAN_GP/logs/
+Evaluation/TTUR-FID_tensorflow\ v1/WGAN_GP/inception-2015-12-05/
+Evaluation/TTUR-FID_tensorflow\ v1/BEGAN_FID_batched/*.pb
+Evaluation/TTUR-FID_tensorflow\ v1/DCGAN_FID_batched/*.pb
+Evaluation/TTUR-FID_tensorflow\ v1/WGAN_GP/*.pb
+
+# ===============================
+# Images (input images)
+# ===============================
+input/*.png
+input/*.jpg
+input/*.JPG
+input/*.PNG
+
+# ===============================
+# OS
+# ===============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ===============================
+# Misc
+# ===============================
+*.log
+*.tmp
+*.bak
+bash.sh
