@@ -1,5 +1,11 @@
 # GAN-based Hairstyle Transfer Networks
 
+<div align="center">
+
+  [English](README.md) | [中文](README.zh-CN.md)
+
+</div>
+
 > Interactive hair style transfer based on **StyleGAN2 latent space editing**. Implementation of *Barbershop: Getting Your Haircut via Self-Supervised Learning* (ICCV 2021).
 
 [![Python](https://img.shields.io/badge/python-3.7-blue.svg)]()
