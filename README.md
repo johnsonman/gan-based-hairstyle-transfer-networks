@@ -6,8 +6,6 @@
 
 </div>
 
-> Interactive hair style transfer based on **StyleGAN2 latent space editing**. Implementation of *Barbershop: Getting Your Haircut via Self-Supervised Learning* (ICCV 2021).
-
 [![Python](https://img.shields.io/badge/python-3.7-blue.svg)]()
 [![PyTorch](https://img.shields.io/badge/pytorch-1.7.1-orange.svg)]()
 [![CUDA](https://img.shields.io/badge/cuda-11.0-green.svg)]()

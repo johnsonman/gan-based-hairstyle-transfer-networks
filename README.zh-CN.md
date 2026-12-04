@@ -6,8 +6,6 @@
 
 </div>
 
-> 基于 **StyleGAN2 隐空间编辑**的交互式发型迁移。本仓库是论文 *Barbershop: Getting Your Haircut via Self-Supervised Learning* (ICCV 2021) 的实现。
-
 [![Python](https://img.shields.io/badge/python-3.7-blue.svg)]()
 [![PyTorch](https://img.shields.io/badge/pytorch-1.7.1-orange.svg)]()
 [![CUDA](https://img.shields.io/badge/cuda-11.0-green.svg)]()
