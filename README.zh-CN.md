@@ -25,7 +25,6 @@
 - [环境安装](#环境安装)
 - [快速上手](#快速上手)
 - [评估指标](#评估指标)
-- [参考文献](#参考文献)
 
 ---
 
@@ -289,32 +288,8 @@ output/
 
 ---
 
-## 参考文献
-
-**论文**
-- **Barbershop: Getting Your Haircut via Self-Supervised Learning**，Yang 等，ICCV 2021。[arXiv:2106.07461](https://arxiv.org/abs/2106.07461)
-
-**使用的预训练模型**
-- **StyleGAN2** — Karras 等，*Analyzing and Improving the Image Quality of StyleGAN*，CVPR 2020。
-- **BiSeNet** — Yu 等，*BiSeNet V2: Bilateral Network with Guided Aggregation for Real-time Semantic Segmentation*，T-IP 2021。
-- **LPIPS** — Zhang 等，*The Unreasonable Effectiveness of Deep Features as a Perceptual Metric*，CVPR 2018。
-- **FFHQ** — Karras 等，*A Style-Based Generator Architecture for Generative Adversarial Networks*，CVPR 2019。
-
-**相关工作**
-- II2S (Zhu 等，ECCV 2022) — 隐空间反演用于属性编辑。
-- StyleAlign (Yang 等，ECCV 2022) — 通过 style-code 操作进行身份保持编辑。
-- HairCLIP (Wei 等，CVPR 2022) — 基于 CLIP 的文本引导发型编辑。
-
----
-
 ## 许可证
 
 MIT License。详见 [LICENSE](LICENSE)。
 
 注意：预训练权重（`ffhq.pt`、`seg.pth`、人脸关键点模型）遵循其原始上游许可证 —— 请参阅对应上游仓库。
-
----
-
-## 贡献
-
-原始实现来自 Barbershop 论文作者。本仓库在此基础上进行了重构和文档化。欢迎提交 Pull Request！

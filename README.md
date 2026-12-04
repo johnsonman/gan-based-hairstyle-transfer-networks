@@ -25,7 +25,6 @@
 - [Installation](#installation)
 - [Quick Start](#quick-start)
 - [Metrics](#metrics)
-- [References](#references)
 
 ---
 
@@ -290,32 +289,8 @@ output/
 
 ---
 
-## References
-
-**Paper**
-- **Barbershop: Getting Your Haircut via Self-Supervised Learning**, Yang et al., ICCV 2021. [arXiv:2106.07461](https://arxiv.org/abs/2106.07461)
-
-**Pretrained models used**
-- **StyleGAN2** — Karras et al., *Analyzing and Improving the Image Quality of StyleGAN*, CVPR 2020.
-- **BiSeNet** — Yu et al., *BiSeNet V2: Bilateral Network with Guided Aggregation for Real-time Semantic Segmentation*, T-IP 2021.
-- **LPIPS** — Zhang et al., *The Unreasonable Effectiveness of Deep Features as a Perceptual Metric*, CVPR 2018.
-- **FFHQ** — Karras et al., *A Style-Based Generator Architecture for Generative Adversarial Networks*, CVPR 2019.
-
-**Related work**
-- II2S (Zhu et al., ECCV 2022) — latent inversion for attribute editing.
-- StyleAlign (Yang et al., ECCV 2022) — identity-preserving editing via style-code manipulation.
-- HairCLIP (Wei et al., CVPR 2022) — text-guided hair editing with CLIP.
-
----
-
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
 
 Note: pretrained weights (`ffhq.pt`, `seg.pth`, shape predictor) are redistributed under their original licenses — see upstream repositories for terms.
-
----
-
-## Contributors
-
-Original implementation by the Barbershop authors. Refactored and documented for this repository. Pull requests welcome!
